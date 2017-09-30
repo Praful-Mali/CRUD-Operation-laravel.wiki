@@ -1,5 +1,15 @@
 Welcome to the CRUD-Operation- in Laravel
-Step 1: Create a Laravel project
+CRUD Operations in Laravel 5
+
+To demonstrate view, add, edit, and delete functionality, we’ll show the post management system in Laravel 5. This sample Laravel CRUD application has the following functionality.
+
+* Retrieve posts data from the database and listed in the web page.
+* Fetch post details.
+* Add a new post and insert post information into the database.
+* Edit post and update post information into the database.
+* Delete post data from the database.
+
+((*Step 1: Create a Laravel project*))
 
 	Command  : composer create-project --prefer-dist laravel/laravel Laravel54
 	
