@@ -1,0 +1,40 @@
+Welcome to the CRUD-Operation- in Laravel
+Step 1: Create a Laravel project
+
+	Command  : composer create-project --prefer-dist laravel/laravel Laravel54
+	
+Step 2: Edit .env file for database configuration
+
+	DB_CONNECTION=mysql
+	DB_HOST=127.0.0.1
+	DB_PORT=3306
+	DB_DATABASE=laravel54
+	DB_USERNAME=root
+	DB_PASSWORD=
+	
+Step 3: Use migrations provided by laravel to create users and password_resets table Now go to terminal, and run following command.
+
+	Command : php artisan migrate
+
+Step 4: Create a controller file for our CRUD operations.
+	
+	Command : php artisan make:controller CURDcontroller
+	
+	Now go to laravel54 > app > Http > Controllers, you will see CRUDController file in that folder.
+	
+Step 5: Create a model file for CRUD operations.
+
+	Command : php artisan make:model Curd -m
+	
+Step 6: Edit crud migration file and create the required fields for the database.
+	Migration file is located in laravel54 > database > migrations folder.
+	
+	Command : php artisan migrate;
+	
+Step 7: Create views for set up a form
+
+Step 8: Create a form in create.blade.php
+
+Step 9: Setup a route for the request handling.
+	Go to the routes > web.php
+
